@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Movie-Props-App/static/css/main.e4e912f0.css",
+    "main.js": "/Movie-Props-App/static/js/main.a7ef3808.js",
+    "index.html": "/Movie-Props-App/index.html",
+    "main.e4e912f0.css.map": "/Movie-Props-App/static/css/main.e4e912f0.css.map",
+    "main.a7ef3808.js.map": "/Movie-Props-App/static/js/main.a7ef3808.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e4e912f0.css",
+    "static/js/main.a7ef3808.js"
+  ]
+}
